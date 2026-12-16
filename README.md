@@ -1,6 +1,6 @@
 # @apilki/wb — Postman Collection
 
-**Запросов: 309 · Собрано: 2026-12-15**
+**Запросов: 309 · Собрано: 2026-12-16**
 
 Готовая [Postman Collection v2.1](postman/collection.json) для **Wildberries Seller API**: 309 запросов — все операции официальной спецификации, по папкам-разделам.
 
